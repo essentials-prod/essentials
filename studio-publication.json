@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "publisher": "Essentials Studio",
-  "operation": "58297b2676cd472b900b08dd049be8d6",
+  "operation": "b83d3dcff05b480980111d61a6925ca3",
   "kind": "publish",
-  "build": 86,
-  "output_sha256": "56f2f5617af47f94e19b159619b2f5ed305939076e4609d4dc48d858f8a6b180",
+  "build": 97,
+  "output_sha256": "7e44e0a8cf50be6a1492f1e6399bb89d93105ffcf760c7229b5dcc39c110a582",
   "rollback_target": null,
   "files": {
     "_studio-build.json": {
       "bytes": 788,
-      "sha256": "7be7a5ad89d87879b8d85a0281cd1fdd7fe3ceaf17958cd15ad31ec48522fff8",
-      "git_blob": "1bac72d3952820405397687caf20c34ce2e3afad"
+      "sha256": "0b67957bdf39743d49535a4df908fcea45b348c94a5ea6ce67d249beec9942e1",
+      "git_blob": "b6ce1791f79281444dde87dc39fa53f14f2d9af7"
     },
     "assets/chemical-category-images/dish-machine.png": {
       "bytes": 200162,
@@ -18887,6 +18887,11 @@
       "sha256": "bf9e78c24a6560497c21436bf849a13ec0a32fa29629ca8dd2be2e4bfb6a9c2e",
       "git_blob": "8e988baabcaa0431e45c0164a33e3fd2f7b7adf1"
     },
+    "assets/uploads/3706-4b81e242a8e6.jpg": {
+      "bytes": 13153,
+      "sha256": "4b81e242a8e6a0aa31e0480a4e359355425bf6c89dfd31f6bd096ddf295da5a2",
+      "git_blob": "424542e89153b29aa261298017e847c78c2ab192"
+    },
     "assets/uploads/document-3636.pdf": {
       "bytes": 169048,
       "sha256": "1bbd2c0f1e7b2b104fc8761f0a5c0a2a047f831802a010e57b064ccea4a81257",
@@ -19131,6 +19136,16 @@
       "bytes": 2195663,
       "sha256": "550bd57f9e782ce202e8b3f78bde727b30377a6944124c9a12d88a2d223ce27e",
       "git_blob": "122805019372c9696aa034b947e94a1a3b4b2afc"
+    },
+    "assets/uploads/document-3707.pdf": {
+      "bytes": 857289,
+      "sha256": "202e342d11cbbd118b8c1e94b5528d0dd298f4c00e87318efe0b7134fbe9eb0c",
+      "git_blob": "bc02e813b887266ed17e0b05f715a4688342ac4b"
+    },
+    "assets/uploads/document-3708.pdf": {
+      "bytes": 6298533,
+      "sha256": "d74a0de467d1f1f2041675bc6394e1cef2042b274b92288d75749dd3557b5a74",
+      "git_blob": "daf35c01a23662e59eea2562094a78ec8f26ca5c"
     },
     "assets/vendor/zxing-browser-0.1.5.min.js": {
       "bytes": 395062,
@@ -20037,6 +20052,11 @@
       "sha256": "64bc6f071f2220bfb3cbc1461747c4aff476eeef4622d940ac98a4f9e05687cd",
       "git_blob": "7b84867082a0f44b06cfeb0f111418f522e1a297"
     },
+    "equipment/CC208H.html": {
+      "bytes": 2641,
+      "sha256": "f772523a77602c3385c91dfa8d1afca6856ae8b29501cf0219fc256a7ce96701",
+      "git_blob": "7b1e05f76ab3176fd3049aebd7d0d969a1ef969a"
+    },
     "equipment/CMA180-S.html": {
       "bytes": 464,
       "sha256": "2abfa64fb504788332cd7f8f483cd9642885e6d91e2d69d173cf2635596f7120",
@@ -20263,9 +20283,9 @@
       "git_blob": "9d358d2cbff942691d8febc0692920dbdb1d708d"
     },
     "laundry-formula-selector.html": {
-      "bytes": 19611,
-      "sha256": "898c95ea862a5aa1d9da3ad161d7d1564d44d38ff3a87d6eb0c5b72cbe897484",
-      "git_blob": "917aa397c4bdb9fe1e2ec63c5f95e51778fed47e"
+      "bytes": 19680,
+      "sha256": "57b67672dd794c0ed8272591b542e5122649f79dfedef5752fa16d5a691fdc07",
+      "git_blob": "70ee38c0bd9d1f2e162866b1af4d650982645e5b"
     },
     "laundry.html": {
       "bytes": 2764,
@@ -20473,24 +20493,24 @@
       "git_blob": "7ca61b8438a5e4984621008d11bc65c668394873"
     },
     "mechanical-warewash-categories/conveyor.html": {
-      "bytes": 2468,
-      "sha256": "deb0acfffa86cd85a7ab6e26a8d9c79073c5536c463eceae0c9430366d86f6bd",
-      "git_blob": "a9170950c6c4a38ade64b51579160e64027790ec"
+      "bytes": 2454,
+      "sha256": "6f371013c0c3616168dbffdb5bba94d9e7b6261dacf8fef8e78a5a4586888393",
+      "git_blob": "98c0bd6f8efbbee9005d49ac9f44e9d65da2ec21"
     },
     "mechanical-warewash-categories/double-rack.html": {
-      "bytes": 1864,
-      "sha256": "fb94201aa7afee2ed33c41f1c4d0846a651b1c8730bf242eac2f29b2ef00d2d9",
-      "git_blob": "f019da336817068b97c2e56266de2e16335be566"
+      "bytes": 1850,
+      "sha256": "f1a37685506da1091569e0f1a5d434557080e716cb8b583063c05aaa4634efff",
+      "git_blob": "fe1d5aaeb3b40b29be79578e0a967c079ad4c66a"
     },
     "mechanical-warewash-categories/single-rack.html": {
-      "bytes": 5688,
-      "sha256": "854efc56b6761d9bee5c172038beaede2e8d94ab39af0ffbb6be34252813914f",
-      "git_blob": "42eda94d36ded2a2f343cc2b8610d11b7b179b47"
+      "bytes": 5674,
+      "sha256": "a3f8eedcbac58dfdfa93695f01620f488fd76e9169bd02f296f6b73587a1eb44",
+      "git_blob": "f444b2b5024918b705dd1301ba96cc9fd7d888dc"
     },
     "mechanical-warewash-categories/undercounter.html": {
-      "bytes": 4090,
-      "sha256": "ecc30f772ceabd7a99108ed8ba816e81748231f07434b8a6934e42f81ee09b02",
-      "git_blob": "3e96eae15ee2f10710c1ace6c0147bfba5887b5e"
+      "bytes": 4076,
+      "sha256": "57b3b338180985e62228a2813ae8b8e75c59324b31f8bb9438856ae6396b24df",
+      "git_blob": "8d6f0a598c2d443096fd252c9027c2bc893431d5"
     },
     "mechanical-warewash.html": {
       "bytes": 2163,
