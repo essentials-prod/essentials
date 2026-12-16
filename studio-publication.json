@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "publisher": "Essentials Studio",
-  "operation": "3f79087de26147e384ade4df698bc1a4",
+  "operation": "20904a5b5b6a4804a9ee67e587ea7fb8",
   "kind": "publish",
-  "build": 104,
+  "build": 105,
   "output_sha256": "02600594f74777d4c5c897f56df34e36e5b5ea0530bf61e4d05c7bc2ab3cd5b5",
   "rollback_target": null,
   "files": {
     "_studio-build.json": {
       "bytes": 789,
-      "sha256": "0d00caf5e67dec0ad8083068b0cb95b147162ab38a3c98ca9e75a423d053d3f4",
-      "git_blob": "9d6cb37fabe3473f8c27e1ac777add90d0e806f9"
+      "sha256": "a144bb32474cf76ac03d48dd244396680d6ea92b83e798a80c26a48fef0ff7a1",
+      "git_blob": "a133d44e502598f00ed12229db02620d7e969b16"
     },
     "assets/chemical-category-images/dish-machine.png": {
       "bytes": 200162,
