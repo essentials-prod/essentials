@@ -1,0 +1,30 @@
+.top-grid .spec-card {
+  height: auto;
+  max-height: none;
+}
+
+.top-grid .spec-grid {
+  height: auto;
+  grid-template-rows: auto;
+}
+
+.top-grid .spec-item {
+  overflow-wrap: anywhere;
+  min-height: min-content;
+}
+
+.top-grid .manuals-grid {
+  height: auto;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 5rem), 1fr));
+}
+
+.top-grid .manual-bucket .manual-tile {
+  height: auto;
+  padding: 4px;
+}
+
+@media screen and (max-width: 540px) {
+  .page .top-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

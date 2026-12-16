@@ -1,0 +1,53 @@
+.beverage-page .spec-card {
+  height: auto;
+  max-height: none;
+  min-height: 0;
+}
+
+.beverage-page .spec-grid {
+  grid-template-rows: none;
+  align-content: start;
+}
+
+.beverage-page .manuals-spec-item {
+  grid-column: 1 / -1;
+}
+
+.beverage-page .manuals-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.beverage-page .manual-bucket .manual-tile {
+  padding: 6px 10px;
+  font-size: .875rem;
+  line-height: 1.2;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.beverage-page h3 {
+  font-size: 1rem;
+  margin: 8px 4px 4px;
+}
+
+.beverage-equipment {
+  display: grid;
+  gap: 6px;
+  padding-inline-start: 24px;
+}
+
+.beverage-packaging {
+  overflow-x: auto;
+}
+
+.beverage-packaging table {
+  min-width: 430px;
+}
+
+@media screen and (max-width: 480px) {
+  .beverage-page .top-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
