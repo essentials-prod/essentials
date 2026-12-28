@@ -7,9 +7,37 @@
   
   <title>ETAF - Legacy equipment reference</title>
   <link rel="stylesheet" href="../assets/css/navigation.1252c1753797.css">
+  <style>@media screen {
+  .home-strip { display: grid; grid-template-columns: 25% 75%; }
+}
+.home-strip .back-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 10px 2px;
+  border-right: 1px solid currentColor;
+  border-bottom: 4px solid var(--accent-soft, #f4f9d8);
+  color: white;
+  font-weight: 900;
+  letter-spacing: .08em;
+  line-height: 1;
+  text-decoration: none;
+}
+.home-strip .back-button:is(:hover, :focus) {
+  background: white;
+  color: var(--accent, #061a33);
+  outline: 3px solid currentColor;
+  outline-offset: -3px;
+}
+</style>
 </head>
 <body>
-<main class="page"><nav class="home-strip" aria-label="Page navigation"><a class="home-button" href="../index.html">HOME</a></nav><section style="padding:24px"><h1>ETAF</h1><p>Legacy equipment reference</p><p>Published part pages refer to this equipment, but its original equipment page is unavailable and no managed equipment record exists. Specifications and compatibility have not been inferred.</p><p><a href="../part-search.html">Search parts</a></p></section></main>
+<main class="page"><nav class="home-strip" aria-label="Page navigation">
+  <a class="back-button" href="../index.html" onclick="if (history.length > 1) { history.back(); return false; }">BACK</a>
+  <a class="home-button" href="../index.html">HOME</a>
+</nav>
+<section style="padding:24px"><h1>ETAF</h1><p>Legacy equipment reference</p><p>Published part pages refer to this equipment, but its original equipment page is unavailable and no managed equipment record exists. Specifications and compatibility have not been inferred.</p><p><a href="../part-search.html">Search parts</a></p></section></main>
 
 </body>
 </html>

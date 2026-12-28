@@ -8,32 +8,79 @@
   <title>Double Rack - Essentials</title>
   
 <link rel="stylesheet" href="../assets/css/navigation.1252c1753797.css">
+<style>.tile { position: relative; }
+.ted-label {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 1;
+  padding: 3px 6px;
+  border-radius: 4px;
+  background: #fff;
+  color: #387620;
+  font: 900 14px/1 Arial, Helvetica, sans-serif;
+  letter-spacing: .035em;
+  pointer-events: none;
+}
+</style>
 
 
+  <style>@media screen {
+  .home-strip { display: grid; grid-template-columns: 25% 75%; }
+}
+.home-strip .back-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 10px 2px;
+  border-right: 1px solid currentColor;
+  border-bottom: 4px solid var(--accent-soft, #f4f9d8);
+  color: white;
+  font-weight: 900;
+  letter-spacing: .08em;
+  line-height: 1;
+  text-decoration: none;
+}
+.home-strip .back-button:is(:hover, :focus) {
+  background: white;
+  color: var(--accent, #061a33);
+  outline: 3px solid currentColor;
+  outline-offset: -3px;
+}
+</style>
 </head>
 <body>
 
 <main class="page">
-<nav class="home-strip" aria-label="Page navigation"><a class="home-button" href="../index.html">HOME</a></nav>
+<nav class="home-strip" aria-label="Page navigation">
+  <a class="back-button" href="../index.html" onclick="if (history.length > 1) { history.back(); return false; }">BACK</a>
+  <a class="home-button" href="../index.html">HOME</a>
+</nav>
+
 
 <section class="grid"><a class="block" href="../mechanical-warewash/B2.html">
 <div class="equipment-image-wrap">
 <img class="equipment-photo" src="../assets/equipment-images/B2.jpg" alt="CMA B2" loading="lazy" decoding="async">
+
 <span class="preferred-ribbon" aria-label="Preferred equipment"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="6"/><path d="m8.4 12.8-1 8 4.6-2.8 4.6 2.8-1-8"/></svg><span class="preferred-label">PREFERRED</span></span>
 </div><div class="block-title">CMA B2</div></a>
 <a class="block" href="../mechanical-warewash/5AG-ES.html">
 <div class="equipment-image-wrap">
 <img class="equipment-photo" src="../assets/local/0fccc702b4a53e46178bdf25.jpg" alt="ADS 5AG-ES" loading="lazy" decoding="async">
 
+
 </div><div class="block-title">ADS 5AG-ES</div></a>
 <a class="block" href="../mechanical-warewash/CB.html">
 <div class="equipment-image-wrap">
 <img class="equipment-photo" src="../assets/equipment-images/CB.jpg" alt="CMA CB" loading="lazy" decoding="async">
 
+
 </div><div class="block-title">CMA CB</div></a>
 <a class="block" href="../mechanical-warewash/SB.html">
 <div class="equipment-image-wrap">
 <img class="equipment-photo" src="../assets/uploads/3682-216229f31706.jpg" alt="CMA S-B" loading="lazy" decoding="async">
+
 
 </div><div class="block-title">CMA S-B</div></a>
 </section>

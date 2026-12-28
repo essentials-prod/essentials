@@ -26,11 +26,39 @@
 </style>
 
 
+  <style>@media screen {
+  .home-strip { display: grid; grid-template-columns: 25% 75%; }
+}
+.home-strip .back-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 10px 2px;
+  border-right: 1px solid currentColor;
+  border-bottom: 4px solid var(--accent-soft, #f4f9d8);
+  color: white;
+  font-weight: 900;
+  letter-spacing: .08em;
+  line-height: 1;
+  text-decoration: none;
+}
+.home-strip .back-button:is(:hover, :focus) {
+  background: white;
+  color: var(--accent, #061a33);
+  outline: 3px solid currentColor;
+  outline-offset: -3px;
+}
+</style>
 </head>
 <body class="online-mode">
 
   <main class="page online-page chemical-page">
-    <nav class="home-strip" aria-label="Page navigation"><a class="home-button" href="../index.html">HOME</a></nav>
+    <nav class="home-strip" aria-label="Page navigation">
+  <a class="back-button" href="../index.html" onclick="if (history.length > 1) { history.back(); return false; }">BACK</a>
+  <a class="home-button" href="../index.html">HOME</a>
+</nav>
+
     <header class="hero"><div class="hero-left"><h1>HP Concentrated Disinfectant</h1></div></header>
     <section class="top-grid ">
       <div class="photo-card detail-photo-thumbnail ">
@@ -57,7 +85,7 @@
 <section class="section-card">
 <h2>Labels, Decals &amp; Accessories</h2>
 <table class="chemical-materials-table"><thead class="soft-header"><tr><th>Material</th><th>Part Number</th><th>Qty</th></tr></thead><tbody>
-<tr><td>Seko 1 GPM (gray)</td><td><strong><a class="part-link" href="../parts/14110.html">14110</a></strong></td><td>1</td></tr><tr><td>Seko 3.5 GPM (yellow)</td><td><strong><a class="part-link" href="../parts/14108.html">14108</a></strong></td><td>1</td></tr><tr><td>Bottle Label</td><td><strong>22329</strong></td><td>1</td></tr>
+<tr><td>Seko Aqua 0.018 (1 GPM) Metering Tip</td><td><strong><a class="part-link" href="../parts/14110.html">14110</a></strong></td><td>1</td></tr><tr><td>Seko Orange 0.025 (3.5 GPM) Metering Tip</td><td><strong><a class="part-link" href="../parts/14108.html">14108</a></strong></td><td>1</td></tr><tr><td>Bottle Label</td><td><strong>22329</strong></td><td>1</td></tr>
 </tbody></table></section>
 
 

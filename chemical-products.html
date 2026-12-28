@@ -8,6 +8,21 @@
   <title>Chemical Products - Essentials</title>
   
 <link rel="stylesheet" href="assets/css/navigation.1252c1753797.css">
+<style>.tile { position: relative; }
+.ted-label {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 1;
+  padding: 3px 6px;
+  border-radius: 4px;
+  background: #fff;
+  color: #387620;
+  font: 900 14px/1 Arial, Helvetica, sans-serif;
+  letter-spacing: .035em;
+  pointer-events: none;
+}
+</style>
 
 <style>
   .product-lookup-input { text-transform: none; }
@@ -31,11 +46,39 @@
 </style>
 
 
+  <style>@media screen {
+  .home-strip { display: grid; grid-template-columns: 25% 75%; }
+}
+.home-strip .back-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 10px 2px;
+  border-right: 1px solid currentColor;
+  border-bottom: 4px solid var(--accent-soft, #f4f9d8);
+  color: white;
+  font-weight: 900;
+  letter-spacing: .08em;
+  line-height: 1;
+  text-decoration: none;
+}
+.home-strip .back-button:is(:hover, :focus) {
+  background: white;
+  color: var(--accent, #061a33);
+  outline: 3px solid currentColor;
+  outline-offset: -3px;
+}
+</style>
 </head>
 <body>
 
 <main class="page">
-<nav class="home-strip" aria-label="Page navigation"><a class="home-button" href="index.html">HOME</a></nav>
+<nav class="home-strip" aria-label="Page navigation">
+  <a class="back-button" href="index.html" onclick="if (history.length > 1) { history.back(); return false; }">BACK</a>
+  <a class="home-button" href="index.html">HOME</a>
+</nav>
+
 <section class="product-lookup" aria-labelledby="product-lookup-title">
   <div class="product-lookup-title" id="product-lookup-title">Product Lookup</div>
   <div class="product-lookup-row">
@@ -178,20 +221,24 @@
 <div class="equipment-image-wrap">
 <img class="equipment-photo" src="assets/chemical-category-images/ready-to-use.png" alt="Ready to Use (RTU)" loading="lazy" decoding="async">
 
+
 </div><div class="block-title">Ready to Use (RTU)</div></a>
 <a class="block" href="chemical-product-categories/laundry.html">
 <div class="equipment-image-wrap">
 <img class="equipment-photo" src="assets/chemical-category-images/laundry.png" alt="Laundry" loading="lazy" decoding="async">
+
 
 </div><div class="block-title">Laundry</div></a>
 <a class="block" href="chemical-product-categories/housekeeping-kitchen.html">
 <div class="equipment-image-wrap">
 <img class="equipment-photo" src="assets/chemical-category-images/housekeeping-kitchen.png" alt="Housekeeping / Kitchen" loading="lazy" decoding="async">
 
+
 </div><div class="block-title">Housekeeping / Kitchen</div></a>
 <a class="block" href="chemical-product-categories/dish-machine.html">
 <div class="equipment-image-wrap">
 <img class="equipment-photo" src="assets/chemical-category-images/dish-machine.png" alt="Dishmachine" loading="lazy" decoding="async">
+
 
 </div><div class="block-title">Dishmachine</div></a>
 </section>

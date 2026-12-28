@@ -8,52 +8,103 @@
   <title>Juice / Cocoa / Tea - Essentials</title>
   
 <link rel="stylesheet" href="assets/css/navigation.1252c1753797.css">
+<style>.tile { position: relative; }
+.ted-label {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 1;
+  padding: 3px 6px;
+  border-radius: 4px;
+  background: #fff;
+  color: #387620;
+  font: 900 14px/1 Arial, Helvetica, sans-serif;
+  letter-spacing: .035em;
+  pointer-events: none;
+}
+</style>
 
 
+  <style>@media screen {
+  .home-strip { display: grid; grid-template-columns: 25% 75%; }
+}
+.home-strip .back-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 10px 2px;
+  border-right: 1px solid currentColor;
+  border-bottom: 4px solid var(--accent-soft, #f4f9d8);
+  color: white;
+  font-weight: 900;
+  letter-spacing: .08em;
+  line-height: 1;
+  text-decoration: none;
+}
+.home-strip .back-button:is(:hover, :focus) {
+  background: white;
+  color: var(--accent, #061a33);
+  outline: 3px solid currentColor;
+  outline-offset: -3px;
+}
+</style>
 </head>
 <body>
 
 <main class="page">
-<nav class="home-strip" aria-label="Page navigation"><a class="home-button" href="index.html">HOME</a></nav>
+<nav class="home-strip" aria-label="Page navigation">
+  <a class="back-button" href="index.html" onclick="if (history.length > 1) { history.back(); return false; }">BACK</a>
+  <a class="home-button" href="index.html">HOME</a>
+</nav>
+
 
 <section class="grid"><a class="block" href="equipment/JDF2S.html">
 <div class="equipment-image-wrap">
 <img class="equipment-photo" src="assets/equipment-images/JDF2S.jpg" alt="JDF2S" loading="lazy" decoding="async">
+
 <span class="preferred-ribbon" aria-label="Preferred equipment"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="6"/><path d="m8.4 12.8-1 8 4.6-2.8 4.6 2.8-1-8"/></svg><span class="preferred-label">PREFERRED</span></span>
 </div><div class="block-title">JDF2S</div></a>
 <a class="block" href="equipment/JDF4S.html">
 <div class="equipment-image-wrap">
 <img class="equipment-photo" src="assets/equipment-images/JDF4S.jpg" alt="JDF4S" loading="lazy" decoding="async">
+
 <span class="preferred-ribbon" aria-label="Preferred equipment"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="6"/><path d="m8.4 12.8-1 8 4.6-2.8 4.6 2.8-1-8"/></svg><span class="preferred-label">PREFERRED</span></span>
 </div><div class="block-title">JDF4S</div></a>
 <a class="block" href="equipment/TB3.html">
 <div class="equipment-image-wrap">
 <img class="equipment-photo" src="assets/equipment-images/TB3.jpg" alt="TB3" loading="lazy" decoding="async">
+
 <span class="preferred-ribbon" aria-label="Preferred equipment"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="6"/><path d="m8.4 12.8-1 8 4.6-2.8 4.6 2.8-1-8"/></svg><span class="preferred-label">PREFERRED</span></span>
 </div><div class="block-title">TB3</div></a>
 <a class="block" href="equipment/TB6.html">
 <div class="equipment-image-wrap">
 <img class="equipment-photo equipment-photo-muted" src="assets/equipment-images/TB6.jpg" alt="TB6" loading="lazy" decoding="async">
 
+
 </div><div class="block-title">TB6</div></a>
 <a class="block" href="equipment/FMD1.html">
 <div class="equipment-image-wrap">
 <img class="equipment-photo" src="assets/equipment-images/FMD1.jpg" alt="FMD1" loading="lazy" decoding="async">
+
 <span class="preferred-ribbon" aria-label="Preferred equipment"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="6"/><path d="m8.4 12.8-1 8 4.6-2.8 4.6 2.8-1-8"/></svg><span class="preferred-label">PREFERRED</span></span>
 </div><div class="block-title">FMD1</div></a>
 <a class="block" href="equipment/iMix-3.html">
 <div class="equipment-image-wrap">
 <img class="equipment-photo equipment-photo-muted" src="assets/equipment-images/iMix-3.jpg" alt="iMix-3" loading="lazy" decoding="async">
 
+
 </div><div class="block-title">iMix-3</div></a>
 <a class="block" href="equipment/QUEST4.html">
 <div class="equipment-image-wrap">
 <img class="equipment-photo equipment-photo-muted" src="assets/uploads/4684-a794ccc4e1b5.jpg" alt="Quest 4000" loading="lazy" decoding="async">
 
+
 </div><div class="block-title">Quest 4000</div></a>
 <a class="block" href="equipment/JDF2SVPDS.html">
 <div class="equipment-image-wrap">
 <img class="equipment-photo equipment-photo-muted" src="assets/equipment-images/JDF2SVPDS.png" alt="JDF2SVPDS" loading="lazy" decoding="async">
+
 
 </div><div class="block-title">JDF2SVPDS</div></a>
 </section>

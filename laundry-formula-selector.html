@@ -139,15 +139,41 @@ main{max-width:1080px;margin:0 auto 16px;padding:0}
   .dose-table th,.dose-table td{padding:12px 5px}
 }
 </style>
+  <style>@media screen {
+  .home-strip { display: grid; grid-template-columns: 25% 75%; }
+}
+.home-strip .back-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 10px 2px;
+  border-right: 1px solid currentColor;
+  border-bottom: 4px solid var(--accent-soft, #f4f9d8);
+  color: white;
+  font-weight: 900;
+  letter-spacing: .08em;
+  line-height: 1;
+  text-decoration: none;
+}
+.home-strip .back-button:is(:hover, :focus) {
+  background: white;
+  color: var(--accent, #061a33);
+  outline: 3px solid currentColor;
+  outline-offset: -3px;
+}
+</style>
 </head>
 <body>
 
 
 <main>
 <div class="page-shell">
-<nav aria-label="Page navigation" class="home-strip">
-<a class="home-button" href="index.html">HOME</a>
+<nav class="home-strip" aria-label="Page navigation">
+  <a class="back-button" href="index.html" onclick="if (history.length > 1) { history.back(); return false; }">BACK</a>
+  <a class="home-button" href="index.html">HOME</a>
 </nav>
+
 <div class="hero">
 <h1>Laundry Formula Selector</h1>
 <p>Select your products and washer size to view chemical doses for each formula.</p>

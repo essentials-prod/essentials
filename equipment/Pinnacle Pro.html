@@ -26,11 +26,39 @@
 </style>
 
 <link rel="stylesheet" href="../assets/css/equipment-detail.css">
+  <style>@media screen {
+  .home-strip { display: grid; grid-template-columns: 25% 75%; }
+}
+.home-strip .back-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 10px 2px;
+  border-right: 1px solid currentColor;
+  border-bottom: 4px solid var(--accent-soft, #f4f9d8);
+  color: white;
+  font-weight: 900;
+  letter-spacing: .08em;
+  line-height: 1;
+  text-decoration: none;
+}
+.home-strip .back-button:is(:hover, :focus) {
+  background: white;
+  color: var(--accent, #061a33);
+  outline: 3px solid currentColor;
+  outline-offset: -3px;
+}
+</style>
 </head>
 <body class="online-mode">
 
   <main class="page online-page ">
-    <nav class="home-strip" aria-label="Page navigation"><a class="home-button" href="../index.html">HOME</a></nav>
+    <nav class="home-strip" aria-label="Page navigation">
+  <a class="back-button" href="../index.html" onclick="if (history.length > 1) { history.back(); return false; }">BACK</a>
+  <a class="home-button" href="../index.html">HOME</a>
+</nav>
+
     <header class="hero"><div class="hero-left"><h1>Dema - Pinnacle Pro</h1></div></header>
     <section class="top-grid ">
       <div class="photo-card detail-photo-thumbnail ">
@@ -91,7 +119,7 @@
 <section class="section-card"><h2>Common Installation Parts</h2>
 
 <table class="parts-table installation"><thead><tr><th>Part #</th><th>Part Description</th><th>Part Bin</th><th>Qty</th></tr></thead><tbody>
-<tr><td><strong><a class="part-link" href="../parts/106CC.html">106CC</a></strong></td><td>1/4&quot; Brass Compression Inline Shut Off Valve</td><td></td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/KR4.html">KR4</a></strong></td><td>1/4&quot; Copper Tubing, 50&#x27; Roll</td><td></td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/10995.html">10995</a></strong></td><td>1/4&quot; Pex 50&#x27; Roll</td><td></td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/17858.html">17858</a></strong></td><td>DETERGENT BOWL, PLASTIC SIPHON BREAKER, VIKING</td><td></td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/60AE-4.html">60AE-4</a></strong></td><td>FITTING, BRASS, INSERT SLEEVE FOR SOFT TUBING, 1/4&quot;</td><td></td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/M4P.html">M4P</a></strong></td><td>Hose Clamp, 1/4&quot; To 5/8&quot;</td><td></td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/16500.html">16500</a></strong></td><td>SANITIZER PUMP KIT, PINNACLE-PRO</td><td>Dema WW Dispenser</td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/13479.html">13479</a></strong></td><td>Tubing For Meteor Bowl, 5/8&quot; Id X 7/8&quot; Od, Order By Ft</td><td></td><td>1</td></tr>
+<tr><td><strong><a class="part-link" href="../parts/106CC.html">106CC</a></strong></td><td>1/4&quot; Brass Compression Inline Shut Off Valve</td><td></td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/KR4.html">KR4</a></strong></td><td>1/4&quot; Copper Tubing, 50&#x27; Roll</td><td></td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/10995.html">10995</a></strong></td><td>1/4&quot; Pex 50&#x27; Roll</td><td></td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/17858.html">17858</a></strong></td><td>DETERGENT BOWL, PLASTIC SIPHON BREAKER, VIKING</td><td></td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/60AE-4.html">60AE-4</a></strong></td><td>FITTING, BRASS, INSERT SLEEVE FOR SOFT TUBING, 1/4&quot;</td><td></td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/M4P.html">M4P</a></strong></td><td>Hose Clamp, 1/4&quot; To 5/8&quot;</td><td></td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/16500.html">16500</a></strong></td><td>SANITIZER PUMP KIT, PINNACLE-PRO</td><td>Dema WW Dispenser</td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/11960.html">11960</a></strong></td><td>STANDPIPE TUBE GUIDE W/CAP, 1/4″ COMPRESSION CONNECTOR</td><td>Standpipe / Dip Tube</td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/13479.html">13479</a></strong></td><td>Tubing For Meteor Bowl, 5/8&quot; Id X 7/8&quot; Od, Order By Ft</td><td></td><td>1</td></tr>
 </tbody></table>
 
 </section>

@@ -5,41 +5,79 @@
   <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <title>Liquid Roast</title>
+  <title>Liquid Roast - Essentials</title>
   
 <link rel="stylesheet" href="../assets/css/navigation.1252c1753797.css">
-<link rel="stylesheet" href="../assets/css/beverages.css">
+<style>.tile { position: relative; }
+.ted-label {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 1;
+  padding: 3px 6px;
+  border-radius: 4px;
+  background: #fff;
+  color: #387620;
+  font: 900 14px/1 Arial, Helvetica, sans-serif;
+  letter-spacing: .035em;
+  pointer-events: none;
+}
+</style>
 
+
+  <style>@media screen {
+  .home-strip { display: grid; grid-template-columns: 25% 75%; }
+}
+.home-strip .back-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 10px 2px;
+  border-right: 1px solid currentColor;
+  border-bottom: 4px solid var(--accent-soft, #f4f9d8);
+  color: white;
+  font-weight: 900;
+  letter-spacing: .08em;
+  line-height: 1;
+  text-decoration: none;
+}
+.home-strip .back-button:is(:hover, :focus) {
+  background: white;
+  color: var(--accent, #061a33);
+  outline: 3px solid currentColor;
+  outline-offset: -3px;
+}
+</style>
 </head>
 <body>
 
-<main class="page beverage-categories">
-  <nav class="home-strip" aria-label="Page navigation"><a class="home-button" href="../index.html">HOME</a></nav>
-  
-  <header class="hero"><h1>Liquid Roast</h1></header>
-  
-  
-  <section>
-    
-    <div class="grid"><a class="site-card" href="../beverage-products/45.html" aria-label="Decaf Blend">
-<div class="site-card-image">
-<div class="photo-placeholder">Photo Not Added</div>
+<main class="page">
+<nav class="home-strip" aria-label="Page navigation">
+  <a class="back-button" href="../index.html" onclick="if (history.length > 1) { history.back(); return false; }">BACK</a>
+  <a class="home-button" href="../index.html">HOME</a>
+</nav>
 
-</div><div class="site-card-title">Decaf Blend</div></a>
-<a class="site-card" href="../beverage-products/43.html" aria-label="Colombian Roast Blend">
-<div class="site-card-image">
-<div class="photo-placeholder">Photo Not Added</div>
 
-</div><div class="site-card-title">Colombian Roast Blend</div></a>
-<a class="site-card" href="../beverage-products/44.html" aria-label="Euro Roast">
-<div class="site-card-image">
-<div class="photo-placeholder">Photo Not Added</div>
+<section class="grid"><a class="block" href="../beverage-products/45.html">
+<div class="equipment-image-wrap">
+<img class="equipment-photo" src="../assets/uploads/6013-ef3d14801758.jpg" alt="Decaf Blend" loading="lazy" decoding="async">
 
-</div><div class="site-card-title">Euro Roast</div></a>
-</div>
-  </section>
-  
-  
+
+</div><div class="block-title">Decaf Blend</div></a>
+<a class="block" href="../beverage-products/43.html">
+<div class="equipment-image-wrap">
+<img class="equipment-photo" src="../assets/uploads/6011-fc1a52a9a8f4.jpg" alt="Colombian Roast Blend" loading="lazy" decoding="async">
+
+
+</div><div class="block-title">Colombian Roast Blend</div></a>
+<a class="block" href="../beverage-products/44.html">
+<div class="equipment-image-wrap">
+<img class="equipment-photo" src="../assets/uploads/6012-327b51a83be4.jpg" alt="Euro Roast" loading="lazy" decoding="async">
+
+
+</div><div class="block-title">Euro Roast</div></a>
+</section>
 </main>
 
 
