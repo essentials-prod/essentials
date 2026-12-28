@@ -6,7 +6,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
   
   <title>Bunn - TB3 | Service Essentials Online</title>
-  <link rel="stylesheet" href="../assets/css/parts.9eb2b1c6fd37.css"><link rel="stylesheet" href="../assets/css/equipment-detail.css">
+  <link rel="stylesheet" href="../assets/css/parts.9eb2b1c6fd37.css">
+
+<style>
+  .chemical-page .chemical-materials-table :is(th, td):nth-child(2) { width: 42%; }
+  .chemical-materials-table :is(th, td),
+  .page .parts-table.installation :is(th, td) { overflow-wrap: anywhere; white-space: normal; }
+  .parts-table.installation :is(th, td):nth-child(1) { width: 24%; }
+  .parts-table.installation :is(th, td):nth-child(3) { width: 21%; }
+  .page .parts-table.installation :is(th, td):last-child { width: 4ch; }
+  .replacement-search { display: flex; gap: 8px; margin: 10px 0; }
+  .replacement-search input, .replacement-search button {
+    min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px;
+    font: inherit; color: var(--ink); background: white;
+  }
+  .replacement-search input { flex: 1; min-width: 0; }
+  .replacement-search button { background: var(--accent-soft); font-weight: bold; cursor: pointer; }
+  @media print { .replacement-search { display: none; } }
+</style>
+
+<link rel="stylesheet" href="../assets/css/equipment-detail.css">
 </head>
 <body class="online-mode">
 
@@ -33,9 +52,42 @@
 </tbody></table></section>
 <section class="info-grid"></section>
 
-<section class="section-card"><h2>Common Replacement Parts</h2><table class="parts-table"><thead><tr><th>Part #</th><th>Part Description</th><th>Part Bin</th></tr></thead><tbody>
+<section class="section-card"><h2>Common Replacement Parts</h2>
+
+<div class="replacement-search">
+  <input type="search" aria-label="Search replacement parts" placeholder="Part number, description or bin" autocomplete="off">
+  <button type="button">Clear</button>
+</div>
+
+<table class="parts-table"><thead><tr><th>Part #</th><th>Part Description</th><th>Part Bin</th></tr></thead><tbody>
 <tr><td><strong><a class="part-link" href="../parts/38969-0001.html">38969-0001</a></strong></td><td>90 DEGREE SILICONE TANK VENT, TB3, ICB, AXIOM, ITB</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/03021-0004.html">03021-0004</a></strong></td><td>BREW BASKET, TB3, TU3, T3, ITCB</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/40297-1000.html">40297-1000</a></strong></td><td>DUAL BREW/DILUTION INLET SOLENOID VALVE ASSY, TB3, TB6, ITB, ITCB</td><td>Bunn Tea</td></tr><tr><td><strong><a class="part-link" href="../parts/03070-1000.html">03070-1000</a></strong></td><td>ELEMENT, HEAT, 1680W, T3, TU3, TB3, TB6</td><td>Elements</td></tr><tr><td><strong><a class="part-link" href="../parts/43644-0000.html">43644-0000</a></strong></td><td>ELTEK VALVE REBUILD KIT, DUAL, CWTF, TB3, JDF S</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/11320.html">11320</a></strong></td><td>FLOW CONTROL ASSEMBLY, .195 GPM, N/S TB3</td><td>Bunn Tea</td></tr><tr><td><strong><a class="part-link" href="../parts/20528-1195.html">20528-1195</a></strong></td><td>FLOW CONTROL ASSY, TU3</td><td>Bunn Tea</td></tr><tr><td><strong><a class="part-link" href="../parts/20526-1195.html">20526-1195</a></strong></td><td>FLOW WASHER KIT, .195 GPM, T-SERIES, RT35</td><td>Red Diamond</td></tr><tr><td><strong><a class="part-link" href="../parts/20526-1750.html">20526-1750</a></strong></td><td>FLOW WASHER KIT, .750 GPM, TU3</td><td>Bunn Tea</td></tr><tr><td><strong><a class="part-link" href="../parts/25137-0001.html">25137-0001</a></strong></td><td>FOOT, 1/4-20, .44HT, C SERIES</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/00943-0000.html">00943-0000</a></strong></td><td>GASKET, HEAT ELEMENT, FIBER, AXIOM, INFUSION, C SERIES, S SERIES, R SERIES, T SERIES</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/00942-0000.html">00942-0000</a></strong></td><td>HEAT ELEMENT NUT, S, C, R, V SERIES</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/01037-0002.html">01037-0002</a></strong></td><td>KIT, FUNNEL TIP AND SCREEN, 0.082, STANDARD BREW, TU3, TB3, TB6, ITB</td><td>Bunn Tea</td></tr><tr><td><strong><a class="part-link" href="../parts/01085-0000.html">01085-0000</a></strong></td><td>LARGER BODY INLET SOLENOID VALVE, BUNN BREWERS</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/37080-0000.html">37080-0000</a></strong></td><td>LIGHTED ON/OFF SWITCH, TB3</td><td>Bunn Tea</td></tr><tr><td><strong><a class="part-link" href="../parts/29329-1000.html">29329-1000</a></strong></td><td>LIMIT THERMOSTAT, AUTO-RESET, AXIOM, S, C, V, R, T, FMD, IMIX, INFUSION</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/37079-0000.html">37079-0000</a></strong></td><td>MOMENTARY START SWITCH, TB3</td><td>Bunn Tea</td></tr><tr><td><strong><a class="part-link" href="../parts/40384-1000.html">40384-1000</a></strong></td><td>N/S DUAL TIMER, T3, TU3, TB3, TB6</td><td>Bunn Tea</td></tr><tr><td><strong><a class="part-link" href="../parts/05518-0000.html">05518-0000</a></strong></td><td>SILICONE SIPHON HUB, VPR, VPS, RT, C</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/01111-0000.html">01111-0000</a></strong></td><td>SOLENOID REBUILD KIT, O/S, INLET VALVE BUNN AUTOS</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/01111-0002.html">01111-0002</a></strong></td><td>SOLENOID VALVE REBUILD KIT, KIP, JDF2S, JDF4S, CWTF, DUAL, SINGLE</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/05515-0000.html">05515-0000</a></strong></td><td>SPRAY HEAD TUBE GASKET, MOST BUNN EQUIP.</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/01075-0000.html">01075-0000</a></strong></td><td>SPRAYHEAD TUBE NUT, MODELS S, V, C, R, D, S, T</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/36576-0000.html">36576-0000</a></strong></td><td>SPRAYHEAD TUBE, TB3, TB6</td><td>Bunn Tea</td></tr><tr><td><strong><a class="part-link" href="../parts/01082-0000.html">01082-0000</a></strong></td><td>SPRAYHEAD, VPR, VPS, R, C, T, S</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/04844-0000.html">04844-0000</a></strong></td><td>TANK LID GASKET, T3, A10, TU3, TB3</td><td>Bunn Tea</td></tr><tr><td><strong><a class="part-link" href="../parts/07073-0000.html">07073-0000</a></strong></td><td>THERMOSTAT GROMMET, ST, VP, S, C SERIES, HC3, FMD, LCR</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/04314-0001.html">04314-0001</a></strong></td><td>THERMOSTAT, STF, MODS, VPR, VPS, CRTF5, CWTF, FMD3, HC3, SINGLE, DUAL</td><td>Bunn Coffee</td></tr>
-</tbody></table></section>
+</tbody></table>
+
+<script>
+(() => {
+  const section = document.currentScript.parentElement;
+  const input = section.querySelector('.replacement-search input');
+  const compact = text => text.toLowerCase().replace(/\s+/g, '');
+  const rows = Array.from(section.querySelectorAll('tbody tr'), row => ({
+    row, text: compact(row.textContent)
+  }));
+  function filterRows() {
+    const terms = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+    for (const {row, text} of rows) {
+      row.hidden = !terms.every(term => text.includes(term));
+    }
+  }
+  input.addEventListener('input', filterRows);
+  section.querySelector('.replacement-search button').addEventListener('click', () => {
+    input.value = '';
+    filterRows();
+    input.focus();
+  });
+  window.addEventListener('pageshow', filterRows);
+})();
+</script>
+
+</section>
 
 
 <section class="section-card">

@@ -6,7 +6,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
   <title>CMA - L-1Xe | Service Essentials</title>
-  <link rel="stylesheet" href="../assets/css/warewash.64da8de94946.css"><link rel="stylesheet" href="../assets/css/warewash-detail-layout.css">
+  <link rel="stylesheet" href="../assets/css/warewash.64da8de94946.css">
+
+<style>
+  .chemical-page .chemical-materials-table :is(th, td):nth-child(2) { width: 42%; }
+  .chemical-materials-table :is(th, td),
+  .page .parts-table.installation :is(th, td) { overflow-wrap: anywhere; white-space: normal; }
+  .parts-table.installation :is(th, td):nth-child(1) { width: 24%; }
+  .parts-table.installation :is(th, td):nth-child(3) { width: 21%; }
+  .page .parts-table.installation :is(th, td):last-child { width: 4ch; }
+  .replacement-search { display: flex; gap: 8px; margin: 10px 0; }
+  .replacement-search input, .replacement-search button {
+    min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px;
+    font: inherit; color: var(--ink); background: white;
+  }
+  .replacement-search input { flex: 1; min-width: 0; }
+  .replacement-search button { background: var(--accent-soft); font-weight: bold; cursor: pointer; }
+  @media print { .replacement-search { display: none; } }
+</style>
+
+<link rel="stylesheet" href="../assets/css/warewash-detail-layout.css">
 </head>
 <body class="online-mode">
 
@@ -50,9 +69,42 @@
 </tbody></table></section>
 
 
-<section class="section-card"><h2>Common Replacement Parts</h2><table class="parts-table"><thead><tr><th>Part #</th><th>Part Description</th><th>Part Bin</th></tr></thead><tbody>
+<section class="section-card"><h2>Common Replacement Parts</h2>
+
+<div class="replacement-search">
+  <input type="search" aria-label="Search replacement parts" placeholder="Part number, description or bin" autocomplete="off">
+  <button type="button">Clear</button>
+</div>
+
+<table class="parts-table"><thead><tr><th>Part #</th><th>Part Description</th><th>Part Bin</th></tr></thead><tbody>
 <tr><td><strong><a class="part-link" href="../parts/00970.60.html">00970.60</a></strong></td><td>8-32 X 1/2″ PHILLIPS FLAT SCREW, L1X16, 180UC</td><td>CMA Mechanical</td></tr><tr><td><strong><a class="part-link" href="../parts/04919.00.html">04919.00</a></strong></td><td>CHEESE HEAD DOOR SCREW, CMA180UC</td><td>CMA Mechanical</td></tr><tr><td><strong><a class="part-link" href="../parts/14898.html">14898</a></strong></td><td>DOOR HANDLE BUTTON, UNDERCOUNTERS, UC180, L1X, L1X16</td><td>CMA Electrical</td></tr><tr><td><strong><a class="part-link" href="../parts/00557.80.html">00557.80</a></strong></td><td>DOOR MAGNET, L1X16, 180UC, GLX</td><td>CMA Mechanical</td></tr><tr><td><strong><a class="part-link" href="../parts/04517.15.html">04517.15</a></strong></td><td>DOOR STOP, BUMPER, ORANGE, CMA180UC, EST-FL</td><td>CMA Mechanical</td></tr><tr><td><strong><a class="part-link" href="../parts/04517.60.html">04517.60</a></strong></td><td>DOOR SUPPORT ROD BRACKET, L1X16</td><td>CMA Mechanical</td></tr><tr><td><strong><a class="part-link" href="../parts/04919.50.html">04919.50</a></strong></td><td>LEFT DOOR SUPPORT ROD, L1X16, GLX</td><td>CMA Mechanical</td></tr><tr><td><strong><a class="part-link" href="../parts/14570.50.html">14570.50</a></strong></td><td>LEFT SIDE DOOR HINGE, L1X, 180UC</td><td>CMA Mechanical</td></tr><tr><td><strong><a class="part-link" href="../parts/12511.50.html">12511.50</a></strong></td><td>LOW LEVEL VACUUM SWITCH FOR LOW LEVEL ALARM</td><td>CMA Electrical</td></tr><tr><td><strong><a class="part-link" href="../parts/00406.00.html">00406.00</a></strong></td><td>POWER LIGHT, RED, L1X</td><td>CMA Electrical</td></tr><tr><td><strong><a class="part-link" href="../parts/14558.61.html">14558.61</a></strong></td><td>REED SWITCH DOOR MAGNET BRACKET, L1X16, 180UC</td><td>CMA Mechanical</td></tr><tr><td><strong><a class="part-link" href="../parts/04918.60.html">04918.60</a></strong></td><td>RIGHT DOOR SUPPORT ROD, L1X16, GLX</td><td>CMA Mechanical</td></tr><tr><td><strong><a class="part-link" href="../parts/14570.00.html">14570.00</a></strong></td><td>RIGHT SIDE DOOR HINGE, L1X, 180UC</td><td>CMA Mechanical</td></tr><tr><td><strong><a class="part-link" href="../parts/12389.html">12389</a></strong></td><td>SANITIZER ALAMR BUZZER, 115V</td><td>CMA Electrical</td></tr><tr><td><strong><a class="part-link" href="../parts/13798.html">13798</a></strong></td><td>SPLASH GUARD FOR DOOR, CMA180UC, GLX, L1X, L1X16</td><td>CMA Mechanical</td></tr>
-</tbody></table></section>
+</tbody></table>
+
+<script>
+(() => {
+  const section = document.currentScript.parentElement;
+  const input = section.querySelector('.replacement-search input');
+  const compact = text => text.toLowerCase().replace(/\s+/g, '');
+  const rows = Array.from(section.querySelectorAll('tbody tr'), row => ({
+    row, text: compact(row.textContent)
+  }));
+  function filterRows() {
+    const terms = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+    for (const {row, text} of rows) {
+      row.hidden = !terms.every(term => text.includes(term));
+    }
+  }
+  input.addEventListener('input', filterRows);
+  section.querySelector('.replacement-search button').addEventListener('click', () => {
+    input.value = '';
+    filterRows();
+    input.focus();
+  });
+  window.addEventListener('pageshow', filterRows);
+})();
+</script>
+
+</section>
 
 
 

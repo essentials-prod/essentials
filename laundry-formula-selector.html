@@ -555,10 +555,10 @@ function render() {
     choices.forEach(({product}) => {
       const td = document.createElement('td');
       if (!valid) {
-        td.textContent = '—';
+        td.textContent = '-';
         td.className = 'missing';
       } else if (!product) {
-        td.textContent = '—';
+        td.textContent = '-';
         td.className = 'zero';
       } else {
         const dose = product.doses && product.doses[formulaIndex];

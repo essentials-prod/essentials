@@ -6,7 +6,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
   
   <title>Bunn - LCA2LP | Service Essentials Online</title>
-  <link rel="stylesheet" href="../assets/css/parts.9eb2b1c6fd37.css"><link rel="stylesheet" href="../assets/css/equipment-detail.css">
+  <link rel="stylesheet" href="../assets/css/parts.9eb2b1c6fd37.css">
+
+<style>
+  .chemical-page .chemical-materials-table :is(th, td):nth-child(2) { width: 42%; }
+  .chemical-materials-table :is(th, td),
+  .page .parts-table.installation :is(th, td) { overflow-wrap: anywhere; white-space: normal; }
+  .parts-table.installation :is(th, td):nth-child(1) { width: 24%; }
+  .parts-table.installation :is(th, td):nth-child(3) { width: 21%; }
+  .page .parts-table.installation :is(th, td):last-child { width: 4ch; }
+  .replacement-search { display: flex; gap: 8px; margin: 10px 0; }
+  .replacement-search input, .replacement-search button {
+    min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px;
+    font: inherit; color: var(--ink); background: white;
+  }
+  .replacement-search input { flex: 1; min-width: 0; }
+  .replacement-search button { background: var(--accent-soft); font-weight: bold; cursor: pointer; }
+  @media print { .replacement-search { display: none; } }
+</style>
+
+<link rel="stylesheet" href="../assets/css/equipment-detail.css">
 </head>
 <body class="online-mode">
 
@@ -33,13 +52,50 @@
 </tbody></table></section>
 <section class="info-grid"></section>
 
-<section class="section-card"><h2>Common Replacement Parts</h2><table class="parts-table"><thead><tr><th>Part #</th><th>Part Description</th><th>Part Bin</th></tr></thead><tbody>
-<tr><td><strong><a class="part-link" href="../parts/26528-0000.html">26528-0000</a></strong></td><td>4″ ADJST BLK LEG, FLANGE, 1=1, JDF&#x27;S, SLJ, CDS, LCR2</td><td>Bunn JDF</td></tr><tr><td><strong><a class="part-link" href="../parts/34666-0001.html">34666-0001</a></strong></td><td>CATCH, DOOR LATCH, 10-LBS FORCE TO OPEN, JDF2S, JDF4S, LCA2, LCR2</td><td>Bunn JDF</td></tr><tr><td><strong><a class="part-link" href="../parts/38726-1007.html">38726-1007</a></strong></td><td>CIRCUIT BOARD MAIN LCA2LP</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/15608.html">15608</a></strong></td><td>COMPRESSION BAND ASSY, LCR, LCA</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/38185-1000.html">38185-1000</a></strong></td><td>COVER, DRIP TRAY, LCA2LP, LCC2LP</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/34167-0000.html">34167-0000</a></strong></td><td>COVER, PUMP BLOCK</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/34387-0000.html">34387-0000</a></strong></td><td>COVER, PUSH BUTTON 2 SWITCH, LCA2LP, LCC2LP, LCR2</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/11681.html">11681</a></strong></td><td>COVER, PUSH BUTTON, 3 SWITCH, LCA2LP LCC2LP</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/38047-1000.html">38047-1000</a></strong></td><td>CUP LOCATER RING, LCA2LP, LCC2LP</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/32345-1000.html">32345-1000</a></strong></td><td>DISPENSE VALVE, 120V, LCC2LP, LCA2LP</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/37846-1000.html">37846-1000</a></strong></td><td>Drip Tray</td><td></td></tr><tr><td><strong><a class="part-link" href="../parts/02755-1000.html">02755-1000</a></strong></td><td>ELEMENT, HEAT, 1425W, STF15, S, AXIOM</td><td>Elements</td></tr><tr><td><strong><a class="part-link" href="../parts/00943-0000.html">00943-0000</a></strong></td><td>GASKET, HEAT ELEMENT, FIBER, AXIOM, INFUSION, C SERIES, S SERIES, R SERIES, T SERIES</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/33801-0001.html">33801-0001</a></strong></td><td>GROMMET, TEMP SENSOR THERMISTOR, JDF, AXIOM, ICB, LCA2LP, ITB</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/00942-0000.html">00942-0000</a></strong></td><td>HEAT ELEMENT NUT, S, C, R, V SERIES</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/34667-0000.html">34667-0000</a></strong></td><td>KEEPER, DOOR LATCH, FLAT, JDF2S, IMIX3S, LCA2/LP,QUEST2, QUEST4</td><td>Bunn JDF</td></tr><tr><td><strong><a class="part-link" href="../parts/29329-1000.html">29329-1000</a></strong></td><td>LIMIT THERMOSTAT, AUTO-RESET, AXIOM, S, C, V, R, T, FMD, IMIX, INFUSION</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/07412-1002.html">07412-1002</a></strong></td><td>LIQUID LEVEL PROBE (1.25″) FMD3, ICBTWIN, AXIOM, ITB</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/24733-0011.html">24733-0011</a></strong></td><td>O-RING, 5/8″ OD, OUTLET DUMP VALVE, FMD, HC3, LCR, LCA2</td><td>Powder Cappuccino</td></tr><tr><td><strong><a class="part-link" href="../parts/33363-0001.html">33363-0001</a></strong></td><td>Power Supply Module</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/34536-0000.html">34536-0000</a></strong></td><td>PUMP MOTOR, LCC2, LCR2,LCA,LCA2</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/32652-0000.html">32652-0000</a></strong></td><td>RETAINING RING, .38 OD, JDF4, LCA2LP</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/34390-0000.html">34390-0000</a></strong></td><td>ROCKER SWITCH CAP, LCC2, LCR2</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/32706-1000.html">32706-1000</a></strong></td><td>ROTOR, PUMP ROLLER, LCA, JDF4</td><td>Bunn JDF</td></tr><tr><td><strong><a class="part-link" href="../parts/14782.html">14782</a></strong></td><td>RPM Sensor</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/03996-0000.html">03996-0000</a></strong></td><td>RUBBER ANTI-SKID PAD, 1.25″ DIAMETER, JDF4</td><td>Bunn JDF</td></tr><tr><td><strong><a class="part-link" href="../parts/02536-0000.html">02536-0000</a></strong></td><td>SILICONE PROBE GROMMET, .375 ID, JDF4, FMD3, ST, LCR, LCA2LP</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/23820-1000.html">23820-1000</a></strong></td><td>STRAINER, 1/4″, ALL AUTOMATICS</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/04221-0000.html">04221-0000</a></strong></td><td>TANK LID GASKET, RT, VPR, VPS, C, AXIOM, LCA2LP</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/14881.html">14881</a></strong></td><td>TEMPERATURE, PROBE, LCR2, LCA2, LCA2LP</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/16185.html">16185</a></strong></td><td>THUMB SCREW CAPTIVE 10/32 X .625 SS</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/42025-0000.html">42025-0000</a></strong></td><td>UNIVERSAL ELTEK SOLENOID VALVE, CWTF, JDF, DUAL, AXIOM</td><td>Bunn Coffee</td></tr>
-</tbody></table></section>
+<section class="section-card"><h2>Common Replacement Parts</h2>
 
-<section class="section-card"><h2>Common Installation Parts</h2><table class="parts-table"><thead><tr><th>Part #</th><th>Part Description</th><th>Part Bin</th></tr></thead><tbody>
-<tr><td><strong><a class="part-link" href="../parts/226-4B4B-B.html">226-4B4B-B</a></strong></td><td>1/4&quot; Barb In-Line Shutoff Ball Valve</td><td></td></tr><tr><td><strong><a class="part-link" href="../parts/13.3-706R.html">13.3-706R</a></strong></td><td>Oetiker, 1=100, .425 - .524, 1/4&quot; Tubing</td><td></td></tr>
-</tbody></table></section>
+<div class="replacement-search">
+  <input type="search" aria-label="Search replacement parts" placeholder="Part number, description or bin" autocomplete="off">
+  <button type="button">Clear</button>
+</div>
+
+<table class="parts-table"><thead><tr><th>Part #</th><th>Part Description</th><th>Part Bin</th></tr></thead><tbody>
+<tr><td><strong><a class="part-link" href="../parts/26528-0000.html">26528-0000</a></strong></td><td>4″ ADJST BLK LEG, FLANGE, 1=1, JDF&#x27;S, SLJ, CDS, LCR2</td><td>Bunn JDF</td></tr><tr><td><strong><a class="part-link" href="../parts/34666-0001.html">34666-0001</a></strong></td><td>CATCH, DOOR LATCH, 10-LBS FORCE TO OPEN, JDF2S, JDF4S, LCA2, LCR2</td><td>Bunn JDF</td></tr><tr><td><strong><a class="part-link" href="../parts/38726-1007.html">38726-1007</a></strong></td><td>CIRCUIT BOARD MAIN LCA2LP</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/15608.html">15608</a></strong></td><td>COMPRESSION BAND ASSY, LCR, LCA</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/38185-1000.html">38185-1000</a></strong></td><td>COVER, DRIP TRAY, LCA2LP, LCC2LP</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/34167-0000.html">34167-0000</a></strong></td><td>COVER, PUMP BLOCK</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/34387-0000.html">34387-0000</a></strong></td><td>COVER, PUSH BUTTON 2 SWITCH, LCA2LP, LCC2LP, LCR2</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/11681.html">11681</a></strong></td><td>COVER, PUSH BUTTON, 3 SWITCH, LCA2LP LCC2LP</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/38047-1000.html">38047-1000</a></strong></td><td>CUP LOCATER RING, LCA2LP, LCC2LP</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/32345-1000.html">32345-1000</a></strong></td><td>DISPENSE VALVE, 120V, LCC2LP, LCA2LP</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/37846-1000.html">37846-1000</a></strong></td><td>Drip Tray</td><td></td></tr><tr><td><strong><a class="part-link" href="../parts/02755-1000.html">02755-1000</a></strong></td><td>ELEMENT, HEAT, 1425W, STF15, S, AXIOM</td><td>Elements</td></tr><tr><td><strong><a class="part-link" href="../parts/00943-0000.html">00943-0000</a></strong></td><td>GASKET, HEAT ELEMENT, FIBER, AXIOM, INFUSION, C SERIES, S SERIES, R SERIES, T SERIES</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/33801-0001.html">33801-0001</a></strong></td><td>GROMMET, TEMP SENSOR THERMISTOR, JDF, AXIOM, ICB, LCA2LP, ITB</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/00942-0000.html">00942-0000</a></strong></td><td>HEAT ELEMENT NUT, S, C, R, V SERIES</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/34667-0000.html">34667-0000</a></strong></td><td>KEEPER, DOOR LATCH, FLAT, JDF2S, IMIX3S, LCA2/LP,QUEST2, QUEST4</td><td>Bunn JDF</td></tr><tr><td><strong><a class="part-link" href="../parts/29329-1000.html">29329-1000</a></strong></td><td>LIMIT THERMOSTAT, AUTO-RESET, AXIOM, S, C, V, R, T, FMD, IMIX, INFUSION</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/07412-1002.html">07412-1002</a></strong></td><td>LIQUID LEVEL PROBE (1.25″) FMD3, ICBTWIN, AXIOM, ITB</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/24733-0011.html">24733-0011</a></strong></td><td>O-RING, 5/8″ OD, OUTLET DUMP VALVE, FMD, HC3, LCR, LCA2</td><td>Powder Cappuccino</td></tr><tr><td><strong><a class="part-link" href="../parts/33363-0001.html">33363-0001</a></strong></td><td>Power Supply Module</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/34536-0000.html">34536-0000</a></strong></td><td>PUMP MOTOR, LCC2, LCR2,LCA,LCA2</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/32652-0000.html">32652-0000</a></strong></td><td>RETAINING RING, .38 OD, JDF4, LCA2LP</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/34390-0000.html">34390-0000</a></strong></td><td>ROCKER SWITCH CAP, LCC2, LCR2</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/32706-1000.html">32706-1000</a></strong></td><td>ROTOR, PUMP ROLLER, LCA, JDF4</td><td>Bunn JDF</td></tr><tr><td><strong><a class="part-link" href="../parts/14782.html">14782</a></strong></td><td>RPM Sensor</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/03996-0000.html">03996-0000</a></strong></td><td>RUBBER ANTI-SKID PAD, 1.25″ DIAMETER, JDF4</td><td>Bunn JDF</td></tr><tr><td><strong><a class="part-link" href="../parts/02536-0000.html">02536-0000</a></strong></td><td>SILICONE PROBE GROMMET, .375 ID, JDF4, FMD3, ST, LCR, LCA2LP</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/23820-1000.html">23820-1000</a></strong></td><td>STRAINER, 1/4″, ALL AUTOMATICS</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/04221-0000.html">04221-0000</a></strong></td><td>TANK LID GASKET, RT, VPR, VPS, C, AXIOM, LCA2LP</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/14881.html">14881</a></strong></td><td>TEMPERATURE, PROBE, LCR2, LCA2, LCA2LP</td><td>Liquid Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/16185.html">16185</a></strong></td><td>THUMB SCREW CAPTIVE 10/32 X .625 SS</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/42025-0000.html">42025-0000</a></strong></td><td>UNIVERSAL ELTEK SOLENOID VALVE, CWTF, JDF, DUAL, AXIOM</td><td>Bunn Coffee</td></tr>
+</tbody></table>
+
+<script>
+(() => {
+  const section = document.currentScript.parentElement;
+  const input = section.querySelector('.replacement-search input');
+  const compact = text => text.toLowerCase().replace(/\s+/g, '');
+  const rows = Array.from(section.querySelectorAll('tbody tr'), row => ({
+    row, text: compact(row.textContent)
+  }));
+  function filterRows() {
+    const terms = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+    for (const {row, text} of rows) {
+      row.hidden = !terms.every(term => text.includes(term));
+    }
+  }
+  input.addEventListener('input', filterRows);
+  section.querySelector('.replacement-search button').addEventListener('click', () => {
+    input.value = '';
+    filterRows();
+    input.focus();
+  });
+  window.addEventListener('pageshow', filterRows);
+})();
+</script>
+
+</section>
+
+<section class="section-card"><h2>Common Installation Parts</h2>
+
+<table class="parts-table installation"><thead><tr><th>Part #</th><th>Part Description</th><th>Part Bin</th><th>Qty</th></tr></thead><tbody>
+<tr><td><strong><a class="part-link" href="../parts/226-4B4B-B.html">226-4B4B-B</a></strong></td><td>1/4&quot; Barb In-Line Shutoff Ball Valve</td><td></td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/13.3-706R.html">13.3-706R</a></strong></td><td>Oetiker, 1=100, .425 - .524, 1/4&quot; Tubing</td><td></td><td>1</td></tr>
+</tbody></table>
+
+</section>
 
 
 

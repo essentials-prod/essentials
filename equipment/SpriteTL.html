@@ -6,7 +6,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
   
   <title>Hydro - SpriteTL | Service Essentials Online</title>
-  <link rel="stylesheet" href="../assets/css/parts.9eb2b1c6fd37.css"><link rel="stylesheet" href="../assets/css/equipment-detail.css">
+  <link rel="stylesheet" href="../assets/css/parts.9eb2b1c6fd37.css">
+
+<style>
+  .chemical-page .chemical-materials-table :is(th, td):nth-child(2) { width: 42%; }
+  .chemical-materials-table :is(th, td),
+  .page .parts-table.installation :is(th, td) { overflow-wrap: anywhere; white-space: normal; }
+  .parts-table.installation :is(th, td):nth-child(1) { width: 24%; }
+  .parts-table.installation :is(th, td):nth-child(3) { width: 21%; }
+  .page .parts-table.installation :is(th, td):last-child { width: 4ch; }
+  .replacement-search { display: flex; gap: 8px; margin: 10px 0; }
+  .replacement-search input, .replacement-search button {
+    min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px;
+    font: inherit; color: var(--ink); background: white;
+  }
+  .replacement-search input { flex: 1; min-width: 0; }
+  .replacement-search button { background: var(--accent-soft); font-weight: bold; cursor: pointer; }
+  @media print { .replacement-search { display: none; } }
+</style>
+
+<link rel="stylesheet" href="../assets/css/equipment-detail.css">
 </head>
 <body class="online-mode">
 
@@ -32,9 +51,42 @@
 </tbody></table></section>
 <section class="info-grid"></section>
 
-<section class="section-card"><h2>Common Replacement Parts</h2><table class="parts-table"><thead><tr><th>Part #</th><th>Part Description</th><th>Part Bin</th></tr></thead><tbody>
+<section class="section-card"><h2>Common Replacement Parts</h2>
+
+<div class="replacement-search">
+  <input type="search" aria-label="Search replacement parts" placeholder="Part number, description or bin" autocomplete="off">
+  <button type="button">Clear</button>
+</div>
+
+<table class="parts-table"><thead><tr><th>Part #</th><th>Part Description</th><th>Part Bin</th></tr></thead><tbody>
 <tr><td><strong><a class="part-link" href="../parts/13-06524-00.html">13-06524-00</a></strong></td><td>DETERGENT MOTOR ONLY, SPRITE</td><td>Laundry</td></tr><tr><td><strong><a class="part-link" href="../parts/22-06685-01.html">22-06685-01</a></strong></td><td>GFS LOGO, DM411, SPRITETL</td><td></td></tr><tr><td><strong><a class="part-link" href="../parts/13-06647-00.html">13-06647-00</a></strong></td><td>KIT, WALL BRACKET AND SCREWS, HYDRO1170, HYDRO1180, SPRITETL</td><td>Hydro WW Dispenser</td></tr><tr><td><strong><a class="part-link" href="../parts/11812.html">11812</a></strong></td><td>NEW GFS LOGO, DM411, SPRITETL</td><td>Hydro WW Dispenser</td></tr><tr><td><strong><a class="part-link" href="../parts/13-06393-11.html">13-06393-11</a></strong></td><td>Pc Board And Front Cover Assembly</td><td>Laundry</td></tr><tr><td><strong><a class="part-link" href="../parts/14901.html">14901</a></strong></td><td>PC BOARD AND FRONT COVER ASSEMBLY, SPRITETL</td><td>Laundry</td></tr><tr><td><strong><a class="part-link" href="../parts/13-06504-00.html">13-06504-00</a></strong></td><td>PRESSURE SWITCH KIT, SPRITE</td><td>Laundry</td></tr><tr><td><strong><a class="part-link" href="../parts/13-06398-00.html">13-06398-00</a></strong></td><td>RED LENS PUMP COVER W/SCREWS, DM411, DM711</td><td>Hydro WW Dispenser</td></tr><tr><td><strong><a class="part-link" href="../parts/13-09206-00.html">13-09206-00</a></strong></td><td>REMOTE PUSH BUTTON ACTIVATOR SWITCH ASS&#x27;Y, SPRITE TL</td><td>Laundry</td></tr><tr><td><strong><a class="part-link" href="../parts/13-08183-00.html">13-08183-00</a></strong></td><td>SIGNAL HARNESS FOUR CONDUCTOR WIRE KIT, SPRITET</td><td></td></tr><tr><td><strong><a class="part-link" href="../parts/14656.html">14656</a></strong></td><td>SQUEEZE TUBE, 1/4″ EPDM, W/ 1/4″ BARB FITTINGS, SPRITETL</td><td>Hydro WW Dispenser</td></tr><tr><td><strong><a class="part-link" href="../parts/13-07028-10.html">13-07028-10</a></strong></td><td>SQUEEZE TUBE, 3/8″ EPDM, W/ 3/8″ BARB FITTINGS, SPRITETL</td><td>Chemical Pump Tube</td></tr><tr><td><strong><a class="part-link" href="../parts/13-06399-10.html">13-06399-10</a></strong></td><td>SQUEEZE TUBE, DETERGENT, 1/4″ EPDM, W/ 1/4″ COMP FITTINGS, DM711, HYDRO1170, 1180, SPRITETL</td><td>Chemical Pump Tube</td></tr><tr><td><strong><a class="part-link" href="../parts/14748.html">14748</a></strong></td><td>SQUEEZE TUBE, SILICONE, WITH 3/8″ BARB FITTINGS, SPRITETL</td><td>Chemical Pump Tube</td></tr>
-</tbody></table></section>
+</tbody></table>
+
+<script>
+(() => {
+  const section = document.currentScript.parentElement;
+  const input = section.querySelector('.replacement-search input');
+  const compact = text => text.toLowerCase().replace(/\s+/g, '');
+  const rows = Array.from(section.querySelectorAll('tbody tr'), row => ({
+    row, text: compact(row.textContent)
+  }));
+  function filterRows() {
+    const terms = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+    for (const {row, text} of rows) {
+      row.hidden = !terms.every(term => text.includes(term));
+    }
+  }
+  input.addEventListener('input', filterRows);
+  section.querySelector('.replacement-search button').addEventListener('click', () => {
+    input.value = '';
+    filterRows();
+    input.focus();
+  });
+  window.addEventListener('pageshow', filterRows);
+})();
+</script>
+
+</section>
 
 
 

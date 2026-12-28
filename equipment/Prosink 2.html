@@ -6,7 +6,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
   
   <title>Seko - Prosink 2 | Service Essentials Online</title>
-  <link rel="stylesheet" href="../assets/css/parts.9eb2b1c6fd37.css"><link rel="stylesheet" href="../assets/css/equipment-detail.css">
+  <link rel="stylesheet" href="../assets/css/parts.9eb2b1c6fd37.css">
+
+<style>
+  .chemical-page .chemical-materials-table :is(th, td):nth-child(2) { width: 42%; }
+  .chemical-materials-table :is(th, td),
+  .page .parts-table.installation :is(th, td) { overflow-wrap: anywhere; white-space: normal; }
+  .parts-table.installation :is(th, td):nth-child(1) { width: 24%; }
+  .parts-table.installation :is(th, td):nth-child(3) { width: 21%; }
+  .page .parts-table.installation :is(th, td):last-child { width: 4ch; }
+  .replacement-search { display: flex; gap: 8px; margin: 10px 0; }
+  .replacement-search input, .replacement-search button {
+    min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px;
+    font: inherit; color: var(--ink); background: white;
+  }
+  .replacement-search input { flex: 1; min-width: 0; }
+  .replacement-search button { background: var(--accent-soft); font-weight: bold; cursor: pointer; }
+  @media print { .replacement-search { display: none; } }
+</style>
+
+<link rel="stylesheet" href="../assets/css/equipment-detail.css">
 </head>
 <body class="online-mode">
 
@@ -32,13 +51,50 @@
 </tbody></table></section>
 <section class="info-grid"></section>
 
-<section class="section-card"><h2>Common Replacement Parts</h2><table class="parts-table"><thead><tr><th>Part #</th><th>Part Description</th><th>Part Bin</th></tr></thead><tbody>
-<tr><td><strong><a class="part-link" href="../parts/14383.html">14383</a></strong></td><td>3.5 GPM, F-GAP, W/O OUTLET TUBE, PROSINK, SEKO</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14389.html">14389</a></strong></td><td>BALL VALVE WITH O-RINGS, PROSINK</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14391.html">14391</a></strong></td><td>BARB, ELBOW - RIGHT ANGLE HOSE, PROSINK, 1=1</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14364.html">14364</a></strong></td><td>EDUCTOR, AIR GAP, 1 GPM, SEKO, PROSINK</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14167.html">14167</a></strong></td><td>EDUCTOR, AIR GAP, 4 GPM, SEKO, PROSINK</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14485.html">14485</a></strong></td><td>FRONT LABEL, PROSINK1</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14486.html">14486</a></strong></td><td>FRONT LABEL, PROSINK2</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14388.html">14388</a></strong></td><td>INLET SWIVEL KIT WITH O-RINGS, PROSINK, NO HOSE WASHER, ORDER 238100</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/12505.html">12505</a></strong></td><td>LABEL, DETERGENT / SANITIZER, SINKMATE, PROSINK</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14387.html">14387</a></strong></td><td>PIPE PLUG, PROSINK</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14291.html">14291</a></strong></td><td>TOP MANIFOLD, PROSINK2</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14949.html">14949</a></strong></td><td>UNIT CONNECTOR WITH O-RINGS, BRASS, PROSINK, SEKO</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14392.html">14392</a></strong></td><td>VALVE, NIPPLE, BETWEEN BALL VALVE AND VENTURI, PROSINK</td><td>Seko Proportioner</td></tr>
-</tbody></table></section>
+<section class="section-card"><h2>Common Replacement Parts</h2>
 
-<section class="section-card"><h2>Common Installation Parts</h2><table class="parts-table"><thead><tr><th>Part #</th><th>Part Description</th><th>Part Bin</th></tr></thead><tbody>
-<tr><td><strong><a class="part-link" href="../parts/11498.html">11498</a></strong></td><td>CHECK VALVE, BLUE, 1/4X1/4 BARB, AFLAS/HASTELLOY, CAUSTIC CHEMICAL</td><td>Delivery Cap / Check Valve</td></tr><tr><td><strong><a class="part-link" href="../parts/5502780.html">5502780</a></strong></td><td>ONE GALLON DIP TUBE WITH CAP AND 1/4″ VINYL TUBING</td><td>Standpipe / Dip Tube</td></tr>
-</tbody></table></section>
+<div class="replacement-search">
+  <input type="search" aria-label="Search replacement parts" placeholder="Part number, description or bin" autocomplete="off">
+  <button type="button">Clear</button>
+</div>
+
+<table class="parts-table"><thead><tr><th>Part #</th><th>Part Description</th><th>Part Bin</th></tr></thead><tbody>
+<tr><td><strong><a class="part-link" href="../parts/14383.html">14383</a></strong></td><td>3.5 GPM, F-GAP, W/O OUTLET TUBE, PROSINK, SEKO</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14389.html">14389</a></strong></td><td>BALL VALVE WITH O-RINGS, PROSINK</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14391.html">14391</a></strong></td><td>BARB, ELBOW - RIGHT ANGLE HOSE, PROSINK, 1=1</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14364.html">14364</a></strong></td><td>EDUCTOR, AIR GAP, 1 GPM, SEKO, PROSINK</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14167.html">14167</a></strong></td><td>EDUCTOR, AIR GAP, 4 GPM, SEKO, PROSINK</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14485.html">14485</a></strong></td><td>FRONT LABEL, PROSINK1</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14486.html">14486</a></strong></td><td>FRONT LABEL, PROSINK2</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14388.html">14388</a></strong></td><td>INLET SWIVEL KIT WITH O-RINGS, PROSINK, NO HOSE WASHER, ORDER 238100</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/12505.html">12505</a></strong></td><td>LABEL, DETERGENT / SANITIZER, SINKMATE, PROSINK</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14387.html">14387</a></strong></td><td>PIPE PLUG, PROSINK</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14291.html">14291</a></strong></td><td>TOP MANIFOLD, PROSINK2</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14949.html">14949</a></strong></td><td>UNIT CONNECTOR WITH O-RINGS, BRASS, PROSINK, SEKO</td><td>Seko Proportioner</td></tr><tr><td><strong><a class="part-link" href="../parts/14392.html">14392</a></strong></td><td>VALVE, NIPPLE, BETWEEN BALL VALVE AND VENTURI, PROSINK</td><td>Seko Proportioner</td></tr>
+</tbody></table>
+
+<script>
+(() => {
+  const section = document.currentScript.parentElement;
+  const input = section.querySelector('.replacement-search input');
+  const compact = text => text.toLowerCase().replace(/\s+/g, '');
+  const rows = Array.from(section.querySelectorAll('tbody tr'), row => ({
+    row, text: compact(row.textContent)
+  }));
+  function filterRows() {
+    const terms = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+    for (const {row, text} of rows) {
+      row.hidden = !terms.every(term => text.includes(term));
+    }
+  }
+  input.addEventListener('input', filterRows);
+  section.querySelector('.replacement-search button').addEventListener('click', () => {
+    input.value = '';
+    filterRows();
+    input.focus();
+  });
+  window.addEventListener('pageshow', filterRows);
+})();
+</script>
+
+</section>
+
+<section class="section-card"><h2>Common Installation Parts</h2>
+
+<table class="parts-table installation"><thead><tr><th>Part #</th><th>Part Description</th><th>Part Bin</th><th>Qty</th></tr></thead><tbody>
+<tr><td><strong><a class="part-link" href="../parts/11498.html">11498</a></strong></td><td>CHECK VALVE, BLUE, 1/4X1/4 BARB, AFLAS/HASTELLOY, CAUSTIC CHEMICAL</td><td>Delivery Cap / Check Valve</td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/10089401.html">10089401</a></strong></td><td>CHECK VALVE, VITON, BLUE/WHITE, 1/4 x 1/4 BARB</td><td>Delivery Cap / Check Valve</td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/10083933.html">10083933</a></strong></td><td>FAUCET ADAPTER KIT, CHICAGO, 2 PIECES</td><td>T&amp;S</td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/10083922.html">10083922</a></strong></td><td>FAUCET ADAPTER KIT, FISHER, 2 PIECES</td><td>T&amp;S</td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/10083911.html">10083911</a></strong></td><td>FAUCET ADAPTER KIT, T&amp;S, 2 PIECES</td><td>T&amp;S</td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/10503.html">10503</a></strong></td><td>FAUCET ADAPTER KIT. USE WITH 3 TANK SINK</td><td>Hoses</td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/5502780.html">5502780</a></strong></td><td>ONE GALLON DIP TUBE WITH CAP AND 1/4″ VINYL TUBING</td><td>Standpipe / Dip Tube</td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/10500.html">10500</a></strong></td><td>OVERHEAD RINSE ARM ADAPTER KIT, USED WITH TS</td><td>Hoses</td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/804.html">804</a></strong></td><td>WIRE RACK, 1 PRODUCT, 1 GALLON, 3100ML, 2700ML</td><td></td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/5209356.html">5209356</a></strong></td><td>WIRE RACK, 2 PRODUCT, 1 GALLON</td><td>Racks / Brackets</td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/5209372.html">5209372</a></strong></td><td>WIRE RACK, 3 PRODUCT, 1 GALLON</td><td>Racks / Brackets</td><td>1</td></tr>
+</tbody></table>
+
+</section>
 
 
 

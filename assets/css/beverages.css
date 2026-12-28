@@ -5,6 +5,7 @@
 }
 
 .beverage-page .spec-grid {
+  grid-template-columns: minmax(0, 1fr);
   grid-template-rows: none;
   align-content: start;
 }
@@ -32,12 +33,6 @@
   margin: 8px 4px 4px;
 }
 
-.beverage-equipment {
-  display: grid;
-  gap: 6px;
-  padding-inline-start: 24px;
-}
-
 .beverage-packaging {
   overflow-x: auto;
 }
@@ -51,3 +46,27 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.beverage-trail {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 6px;
+}
+.beverage-trail a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 6px;
+  color: var(--accent);
+  text-decoration: underline;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+.beverage-categories h1 {
+  font-size: 1.4rem;
+  margin: 8px 0 14px;
+  overflow-wrap: anywhere;
+}
+.beverage-categories .grid + section { margin-top: 14px; }
+.beverage-categories .site-card-title { overflow-wrap: anywhere; }

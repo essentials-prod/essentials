@@ -6,7 +6,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
   
   <title>Seko - OPLMINI | Service Essentials Online</title>
-  <link rel="stylesheet" href="../assets/css/parts.9eb2b1c6fd37.css"><link rel="stylesheet" href="../assets/css/equipment-detail.css">
+  <link rel="stylesheet" href="../assets/css/parts.9eb2b1c6fd37.css">
+
+<style>
+  .chemical-page .chemical-materials-table :is(th, td):nth-child(2) { width: 42%; }
+  .chemical-materials-table :is(th, td),
+  .page .parts-table.installation :is(th, td) { overflow-wrap: anywhere; white-space: normal; }
+  .parts-table.installation :is(th, td):nth-child(1) { width: 24%; }
+  .parts-table.installation :is(th, td):nth-child(3) { width: 21%; }
+  .page .parts-table.installation :is(th, td):last-child { width: 4ch; }
+  .replacement-search { display: flex; gap: 8px; margin: 10px 0; }
+  .replacement-search input, .replacement-search button {
+    min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px;
+    font: inherit; color: var(--ink); background: white;
+  }
+  .replacement-search input { flex: 1; min-width: 0; }
+  .replacement-search button { background: var(--accent-soft); font-weight: bold; cursor: pointer; }
+  @media print { .replacement-search { display: none; } }
+</style>
+
+<link rel="stylesheet" href="../assets/css/equipment-detail.css">
 </head>
 <body class="online-mode">
 
@@ -32,9 +51,42 @@
 </tbody></table></section>
 <section class="info-grid"></section>
 
-<section class="section-card"><h2>Common Replacement Parts</h2><table class="parts-table"><thead><tr><th>Part #</th><th>Part Description</th><th>Part Bin</th></tr></thead><tbody>
+<section class="section-card"><h2>Common Replacement Parts</h2>
+
+<div class="replacement-search">
+  <input type="search" aria-label="Search replacement parts" placeholder="Part number, description or bin" autocomplete="off">
+  <button type="button">Clear</button>
+</div>
+
+<table class="parts-table"><thead><tr><th>Part #</th><th>Part Description</th><th>Part Bin</th></tr></thead><tbody>
 <tr><td><strong><a class="part-link" href="../parts/14477.html">14477</a></strong></td><td>MOUNTING BRACKET, OPLMINI</td><td>Laundry</td></tr><tr><td><strong><a class="part-link" href="../parts/17624.html">17624</a></strong></td><td>PICK-UP/DISHCHARGE TUBING OPLMINI 1=100FT ROLL</td><td>Laundry</td></tr><tr><td><strong><a class="part-link" href="../parts/14506.html">14506</a></strong></td><td>PUMP TUBE WITH 1/4 COMPRESSION FITTINGS, EPDM, OPLMINI &amp; LAVO,WASH BASIC</td><td>Chemical Pump Tube</td></tr><tr><td><strong><a class="part-link" href="../parts/14913.html">14913</a></strong></td><td>PUMP TUBE WITH 1/4 COMPRESSION FITTINGS, VITON, FOR DETERGENT PRODUCTS, OPLMINI</td><td>Chemical Pump Tube</td></tr><tr><td><strong><a class="part-link" href="../parts/14567.html">14567</a></strong></td><td>REMOTE, OPLMINI, OPLMINI-S</td><td>Laundry</td></tr><tr><td><strong><a class="part-link" href="../parts/17037.html">17037</a></strong></td><td>SCREW OPLMINI COVER</td><td>Laundry</td></tr><tr><td><strong><a class="part-link" href="../parts/14909.html">14909</a></strong></td><td>SOLENOID VALVE ASSEMBLY, 24-VOLT DC, OPLMINI-S</td><td>Laundry</td></tr><tr><td><strong><a class="part-link" href="../parts/15488.html">15488</a></strong></td><td>SQUEEZE TUBE WITH BLUE BARB FITTINGS, OPLMINI &amp; LAVO MINIWASH FOR HOME DEPOT</td><td>Chemical Pump Tube</td></tr><tr><td><strong><a class="part-link" href="../parts/15602.html">15602</a></strong></td><td>TUBE STIFFENER, OPLMINI</td><td>Laundry</td></tr>
-</tbody></table></section>
+</tbody></table>
+
+<script>
+(() => {
+  const section = document.currentScript.parentElement;
+  const input = section.querySelector('.replacement-search input');
+  const compact = text => text.toLowerCase().replace(/\s+/g, '');
+  const rows = Array.from(section.querySelectorAll('tbody tr'), row => ({
+    row, text: compact(row.textContent)
+  }));
+  function filterRows() {
+    const terms = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+    for (const {row, text} of rows) {
+      row.hidden = !terms.every(term => text.includes(term));
+    }
+  }
+  input.addEventListener('input', filterRows);
+  section.querySelector('.replacement-search button').addEventListener('click', () => {
+    input.value = '';
+    filterRows();
+    input.focus();
+  });
+  window.addEventListener('pageshow', filterRows);
+})();
+</script>
+
+</section>
 
 
 

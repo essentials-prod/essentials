@@ -6,7 +6,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
   
   <title>Bunn - AxiomDVAPS | Service Essentials Online</title>
-  <link rel="stylesheet" href="../assets/css/parts.9eb2b1c6fd37.css"><link rel="stylesheet" href="../assets/css/equipment-detail.css">
+  <link rel="stylesheet" href="../assets/css/parts.9eb2b1c6fd37.css">
+
+<style>
+  .chemical-page .chemical-materials-table :is(th, td):nth-child(2) { width: 42%; }
+  .chemical-materials-table :is(th, td),
+  .page .parts-table.installation :is(th, td) { overflow-wrap: anywhere; white-space: normal; }
+  .parts-table.installation :is(th, td):nth-child(1) { width: 24%; }
+  .parts-table.installation :is(th, td):nth-child(3) { width: 21%; }
+  .page .parts-table.installation :is(th, td):last-child { width: 4ch; }
+  .replacement-search { display: flex; gap: 8px; margin: 10px 0; }
+  .replacement-search input, .replacement-search button {
+    min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px;
+    font: inherit; color: var(--ink); background: white;
+  }
+  .replacement-search input { flex: 1; min-width: 0; }
+  .replacement-search button { background: var(--accent-soft); font-weight: bold; cursor: pointer; }
+  @media print { .replacement-search { display: none; } }
+</style>
+
+<link rel="stylesheet" href="../assets/css/equipment-detail.css">
 </head>
 <body class="online-mode">
 
@@ -33,13 +52,50 @@
 </tbody></table></section>
 <section class="info-grid"></section>
 
-<section class="section-card"><h2>Common Replacement Parts</h2><table class="parts-table"><thead><tr><th>Part #</th><th>Part Description</th><th>Part Bin</th></tr></thead><tbody>
-<tr><td><strong><a class="part-link" href="../parts/38969-0001.html">38969-0001</a></strong></td><td>90 DEGREE SILICONE TANK VENT, TB3, ICB, AXIOM, ITB</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/00754-0001.html">00754-0001</a></strong></td><td>AIR POT LOCATOR STOP BUMPER, CWTF15AP</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/03656-0000.html">03656-0000</a></strong></td><td>BLACK PORCELAIN WARMER PLATE, 45 HOLE</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/25137-0000.html">25137-0000</a></strong></td><td>BLACK RUBBER FOOT, 1/4-20, .25HT, C SERIES</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/20216-0000.html">20216-0000</a></strong></td><td>BREW BASKET, 7-1/8″ DIAMETER, C-SERIES, S-SERIES, V-SERIES</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/20583-0003.html">20583-0003</a></strong></td><td>BREW BASKET, BLACK PLASTIC, VPR, VPS</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/10934.html">10934</a></strong></td><td>BYPASS VALVE ASS&#x27;Y, 120v, DUALD, SINGLE, ICBDVT, ITCBDV *BREW FOR AXIOM*</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/11630-0001.html">11630-0001</a></strong></td><td>CLAMP, DRAIN TUBING SHUT OFF, DUALD</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/14755.html">14755</a></strong></td><td>DIAPHRAGM FOR BREW VALVE, P SERIES, DUALD, SINGLEB,D, AXIOM, INFUSION SERIES</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/11517-0008.html">11517-0008</a></strong></td><td>DISPENSE VALVE REPAIR KIT, DUAL, SINGLE, ICB, AXIOM</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/02755-1000.html">02755-1000</a></strong></td><td>ELEMENT, HEAT, 1425W, STF15, S, AXIOM</td><td>Elements</td></tr><tr><td><strong><a class="part-link" href="../parts/43644-0000.html">43644-0000</a></strong></td><td>ELTEK VALVE REBUILD KIT, DUAL, CWTF, TB3, JDF S</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/10753.html">10753</a></strong></td><td>FACE PLATE, AXIOMS</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/02596-1005.html">02596-1005</a></strong></td><td>FAUCET ASSY, DUALD, SINGLEB</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/02766-0000.html">02766-0000</a></strong></td><td>FAUCET SEAT CUP, BOTTLE BREWERS, SATC</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/20526-1500.html">20526-1500</a></strong></td><td>FLOW WASHER KIT, .500 GPM, ITCB, SINGLE, SYS3</td><td>Red Diamond</td></tr><tr><td><strong><a class="part-link" href="../parts/00943-0000.html">00943-0000</a></strong></td><td>GASKET, HEAT ELEMENT, FIBER, AXIOM, INFUSION, C SERIES, S SERIES, R SERIES, T SERIES</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/33801-0001.html">33801-0001</a></strong></td><td>GROMMET, TEMP SENSOR THERMISTOR, JDF, AXIOM, ICB, LCA2LP, ITB</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/00942-0000.html">00942-0000</a></strong></td><td>HEAT ELEMENT NUT, S, C, R, V SERIES</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/29485-1001.html">29485-1001</a></strong></td><td>HEAT ELEMENT, 2268W, 120V, ICBDVT, AXIOMDV, ICBSHDV</td><td>Elements</td></tr><tr><td><strong><a class="part-link" href="../parts/02795-0000.html">02795-0000</a></strong></td><td>HI-LIME SPRAYHEAD, 7 HOLE, BLUE PLASTIC, AXIOM</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/28750-0000.html">28750-0000</a></strong></td><td>Inlet Valve Assy, .500Gpm</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/29329-1000.html">29329-1000</a></strong></td><td>LIMIT THERMOSTAT, AUTO-RESET, AXIOM, S, C, V, R, T, FMD, IMIX, INFUSION</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/07412-1002.html">07412-1002</a></strong></td><td>LIQUID LEVEL PROBE (1.25″) FMD3, ICBTWIN, AXIOM, ITB</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/10749.html">10749</a></strong></td><td>LIQUID LEVEL PROBE KIT (1.625″), AXIOM</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/10754.html">10754</a></strong></td><td>MEMBRANE SWITCH TOUCH PAD, AXIOM APS, TC</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/38894-0001.html">38894-0001</a></strong></td><td>ON/OFF MAIN SWITCH, MOST MODELS AFT, DUAL, ICBTWIN, ICBTWIN3.0, U3</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/40763-0001.html">40763-0001</a></strong></td><td>ON/OFF/HEATER SWITCH, AXIOM, ITCBDV, C-SERIES</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/10031.html">10031</a></strong></td><td>PC BOARD, CONTROL, APS/TF 120V, AXIOM</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/38114-0000.html">38114-0000</a></strong></td><td>PROBE GROMMET, ICB, AXIOM, ITB</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/04221-0000.html">04221-0000</a></strong></td><td>TANK LID GASKET, RT, VPR, VPS, C, AXIOM, LCA2LP</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/10748.html">10748</a></strong></td><td>TANK LID, 2 PROBES, AXIOM</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/39085-1001.html">39085-1001</a></strong></td><td>TEMP SENSOR PROBE THERMISTOR, 10.5″, ICBTWINT, AXIOM, ITB</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/23522-0001.html">23522-0001</a></strong></td><td>TOGGLE SWITCH VOLTAGE SELECTOR, DV</td><td>Bunn Coffee</td></tr>
-</tbody></table></section>
+<section class="section-card"><h2>Common Replacement Parts</h2>
 
-<section class="section-card"><h2>Common Installation Parts</h2><table class="parts-table"><thead><tr><th>Part #</th><th>Part Description</th><th>Part Bin</th></tr></thead><tbody>
-<tr><td><strong><a class="part-link" href="../parts/226-4B4B-B.html">226-4B4B-B</a></strong></td><td>1/4&quot; Barb In-Line Shutoff Ball Valve</td><td></td></tr><tr><td><strong><a class="part-link" href="../parts/13.3-706R.html">13.3-706R</a></strong></td><td>Oetiker, 1=100, .425 - .524, 1/4&quot; Tubing</td><td></td></tr>
-</tbody></table></section>
+<div class="replacement-search">
+  <input type="search" aria-label="Search replacement parts" placeholder="Part number, description or bin" autocomplete="off">
+  <button type="button">Clear</button>
+</div>
+
+<table class="parts-table"><thead><tr><th>Part #</th><th>Part Description</th><th>Part Bin</th></tr></thead><tbody>
+<tr><td><strong><a class="part-link" href="../parts/38969-0001.html">38969-0001</a></strong></td><td>90 DEGREE SILICONE TANK VENT, TB3, ICB, AXIOM, ITB</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/00754-0001.html">00754-0001</a></strong></td><td>AIR POT LOCATOR STOP BUMPER, CWTF15AP</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/03656-0000.html">03656-0000</a></strong></td><td>BLACK PORCELAIN WARMER PLATE, 45 HOLE</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/25137-0000.html">25137-0000</a></strong></td><td>BLACK RUBBER FOOT, 1/4-20, .25HT, C SERIES</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/20216-0000.html">20216-0000</a></strong></td><td>BREW BASKET, 7-1/8″ DIAMETER, C-SERIES, S-SERIES, V-SERIES</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/20583-0003.html">20583-0003</a></strong></td><td>BREW BASKET, BLACK PLASTIC, VPR, VPS</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/10934.html">10934</a></strong></td><td>BYPASS VALVE ASS&#x27;Y, 120v, DUALD, SINGLE, ICBDVT, ITCBDV *BREW FOR AXIOM*</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/11630-0001.html">11630-0001</a></strong></td><td>CLAMP, DRAIN TUBING SHUT OFF, DUALD</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/14755.html">14755</a></strong></td><td>DIAPHRAGM FOR BREW VALVE, P SERIES, DUALD, SINGLEB,D, AXIOM, INFUSION SERIES</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/11517-0008.html">11517-0008</a></strong></td><td>DISPENSE VALVE REPAIR KIT, DUAL, SINGLE, ICB, AXIOM</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/02755-1000.html">02755-1000</a></strong></td><td>ELEMENT, HEAT, 1425W, STF15, S, AXIOM</td><td>Elements</td></tr><tr><td><strong><a class="part-link" href="../parts/43644-0000.html">43644-0000</a></strong></td><td>ELTEK VALVE REBUILD KIT, DUAL, CWTF, TB3, JDF S</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/10753.html">10753</a></strong></td><td>FACE PLATE, AXIOMS</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/02596-1005.html">02596-1005</a></strong></td><td>FAUCET ASSY, DUALD, SINGLEB</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/02766-0000.html">02766-0000</a></strong></td><td>FAUCET SEAT CUP, BOTTLE BREWERS, SATC</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/20526-1500.html">20526-1500</a></strong></td><td>FLOW WASHER KIT, .500 GPM, ITCB, SINGLE, SYS3</td><td>Red Diamond</td></tr><tr><td><strong><a class="part-link" href="../parts/00943-0000.html">00943-0000</a></strong></td><td>GASKET, HEAT ELEMENT, FIBER, AXIOM, INFUSION, C SERIES, S SERIES, R SERIES, T SERIES</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/33801-0001.html">33801-0001</a></strong></td><td>GROMMET, TEMP SENSOR THERMISTOR, JDF, AXIOM, ICB, LCA2LP, ITB</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/00942-0000.html">00942-0000</a></strong></td><td>HEAT ELEMENT NUT, S, C, R, V SERIES</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/29485-1001.html">29485-1001</a></strong></td><td>HEAT ELEMENT, 2268W, 120V, ICBDVT, AXIOMDV, ICBSHDV</td><td>Elements</td></tr><tr><td><strong><a class="part-link" href="../parts/02795-0000.html">02795-0000</a></strong></td><td>HI-LIME SPRAYHEAD, 7 HOLE, BLUE PLASTIC, AXIOM</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/28750-0000.html">28750-0000</a></strong></td><td>Inlet Valve Assy, .500Gpm</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/29329-1000.html">29329-1000</a></strong></td><td>LIMIT THERMOSTAT, AUTO-RESET, AXIOM, S, C, V, R, T, FMD, IMIX, INFUSION</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/07412-1002.html">07412-1002</a></strong></td><td>LIQUID LEVEL PROBE (1.25″) FMD3, ICBTWIN, AXIOM, ITB</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/10749.html">10749</a></strong></td><td>LIQUID LEVEL PROBE KIT (1.625″), AXIOM</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/10754.html">10754</a></strong></td><td>MEMBRANE SWITCH TOUCH PAD, AXIOM APS, TC</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/38894-0001.html">38894-0001</a></strong></td><td>ON/OFF MAIN SWITCH, MOST MODELS AFT, DUAL, ICBTWIN, ICBTWIN3.0, U3</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/40763-0001.html">40763-0001</a></strong></td><td>ON/OFF/HEATER SWITCH, AXIOM, ITCBDV, C-SERIES</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/10031.html">10031</a></strong></td><td>PC BOARD, CONTROL, APS/TF 120V, AXIOM</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/38114-0000.html">38114-0000</a></strong></td><td>PROBE GROMMET, ICB, AXIOM, ITB</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/04221-0000.html">04221-0000</a></strong></td><td>TANK LID GASKET, RT, VPR, VPS, C, AXIOM, LCA2LP</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/10748.html">10748</a></strong></td><td>TANK LID, 2 PROBES, AXIOM</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/39085-1001.html">39085-1001</a></strong></td><td>TEMP SENSOR PROBE THERMISTOR, 10.5″, ICBTWINT, AXIOM, ITB</td><td>Bunn Coffee</td></tr><tr><td><strong><a class="part-link" href="../parts/23522-0001.html">23522-0001</a></strong></td><td>TOGGLE SWITCH VOLTAGE SELECTOR, DV</td><td>Bunn Coffee</td></tr>
+</tbody></table>
+
+<script>
+(() => {
+  const section = document.currentScript.parentElement;
+  const input = section.querySelector('.replacement-search input');
+  const compact = text => text.toLowerCase().replace(/\s+/g, '');
+  const rows = Array.from(section.querySelectorAll('tbody tr'), row => ({
+    row, text: compact(row.textContent)
+  }));
+  function filterRows() {
+    const terms = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+    for (const {row, text} of rows) {
+      row.hidden = !terms.every(term => text.includes(term));
+    }
+  }
+  input.addEventListener('input', filterRows);
+  section.querySelector('.replacement-search button').addEventListener('click', () => {
+    input.value = '';
+    filterRows();
+    input.focus();
+  });
+  window.addEventListener('pageshow', filterRows);
+})();
+</script>
+
+</section>
+
+<section class="section-card"><h2>Common Installation Parts</h2>
+
+<table class="parts-table installation"><thead><tr><th>Part #</th><th>Part Description</th><th>Part Bin</th><th>Qty</th></tr></thead><tbody>
+<tr><td><strong><a class="part-link" href="../parts/226-4B4B-B.html">226-4B4B-B</a></strong></td><td>1/4&quot; Barb In-Line Shutoff Ball Valve</td><td></td><td>1</td></tr><tr><td><strong><a class="part-link" href="../parts/13.3-706R.html">13.3-706R</a></strong></td><td>Oetiker, 1=100, .425 - .524, 1/4&quot; Tubing</td><td></td><td>1</td></tr>
+</tbody></table>
+
+</section>
 
 
 <section class="section-card">
