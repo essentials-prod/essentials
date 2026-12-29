@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "publisher": "Essentials Studio",
-  "operation": "409872b9403842d0afe8e2806e8180b1",
+  "operation": "c407969e73f24bddb26599a4ab852aca",
   "kind": "publish",
-  "build": 126,
-  "output_sha256": "5d2c22da1ad7a583ba21247eb31738ebb02f1ad6bd228bd288f8e1678eda0f2a",
+  "build": 127,
+  "output_sha256": "baad774dd4f7416883a09b9a22b34e01909dea51df9b76b35aa0744a79a85ede",
   "rollback_target": null,
   "files": {
     "_studio-build.json": {
       "bytes": 815,
-      "sha256": "eefb2a1d843836b19449a34f907293e4b59a3eec0bdd872d6af2ab1062d2b0e0",
-      "git_blob": "36fe1592598b15e7c5c0f0e0c681f0b156613a91"
+      "sha256": "a3c980105f417fc6ad7db2c57f6fc3f8713378cd1f076703cc5b3b5a8db3c1c3",
+      "git_blob": "b63217687355e6e70b9def4a63cb4ebe98909d41"
     },
     "assets/chemical-category-images/dish-machine.png": {
       "bytes": 200162,
@@ -97718,9 +97718,9 @@
       "git_blob": "d3637de75dd9e55d0f8a71e38f7929a4ccaf2fd8"
     },
     "site-assessment/index.html": {
-      "bytes": 2723828,
-      "sha256": "a5d4269f478b80af290e9f7199a46c2321eadc8a9db2db204dd4a30f363a098d",
-      "git_blob": "394cb31172ecaa9db064bb591f97d6ddad2a4d52"
+      "bytes": 2727642,
+      "sha256": "58d3d56e84b095876f95d9ef506f226fe7adf872d587cfefe3b456b28e343477",
+      "git_blob": "d8834b4fa5c61c95868a806e8d141968147883f5"
     },
     "site-assessment/photos/0005bcd8f125e275d195be3e1d988245.webp": {
       "bytes": 2230,
@@ -117036,11 +117036,6 @@
       "bytes": 1446,
       "sha256": "b840bb848baed3e1abd5646e560651ff3403dea56cbe9a124f815a84fc53e463",
       "git_blob": "fdc7e675ba7c5b32e26000ac8f5a2df0d6af2221"
-    },
-    "site-assessment/photos/b85b7b2ad9fc08894374875329433eeb.webp": {
-      "bytes": 3732,
-      "sha256": "b85b7b2ad9fc08894374875329433eeb221ba43bb3434a18e2844828c2c26bdd",
-      "git_blob": "55b42c09c37b1434417a6dac1b2c24b8f23e74a2"
     },
     "site-assessment/photos/b868ab78ce39e1a3031fd5aa14e1d99f.webp": {
       "bytes": 3044,
